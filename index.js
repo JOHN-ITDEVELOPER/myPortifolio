@@ -15,69 +15,25 @@ const modalClose = document.querySelector('.modal-close');
    the modal never renders a dead "#" link.
    ======================================== */
 const projectsData = {
-    mtaanifix: {
-        title: 'MtaaniFix',
-        image: 'assets/mtaanifix.png',
-        alt: 'MtaaniFix marketplace connecting clients to verified fundis in Kenya',
-        description: 'MtaaniFix is a two-sided service marketplace connecting clients with verified skilled tradespeople (fundis) across Kenya -plumbers, electricians, and other home-service professionals. I designed and built the entire platform solo as my final-year project: a booking state machine (pending → quoted → confirmed → in progress → completed), staged contact reveal to prevent off-platform circumvention, in-app chat, and a commission and verified-badge system. In production it runs on Azure App Service with Azure Database for MySQL Flexible Server, fronted by Cloudflare for CDN and WAF protection, deployed through GitHub Actions CI/CD. Backend and infrastructure optimization brought average response time down from roughly 2.8s to 83ms.',
-        tech: 'Laravel • Blade • MySQL (Azure Flexible Server) • Cloudflare • GitHub Actions',
-        role: 'Sole Developer -full-stack build, database design, cloud infrastructure, deployment, and platform integrity systems.',
-        demoUrl: 'https://mtaanifix.tech',
-        demoLabel: 'Visit Live Site',
-        repoUrl: 'https://github.com/JOHN-ITDEVELOPER',
-        repoLabel: 'GitHub Profile'
-    },
-    sitegred: {
-        title: 'SiteGred',
-        image: 'assets/sitegred.png',
-        alt: 'SiteGred worker management and payroll platform dashboard',
-        description: 'SiteGred (formerly SiteGrid) is a worker management and payroll system built for construction, agriculture, and events businesses in Kenya. It handles GPS- and photo-verified attendance, automated payroll calculation, M-Pesa B2C disbursements straight to workers, and USSD access for workers without smartphones. The platform earned recognition at KCA University\'s Tech Expo and was presented at Innovation Week.',
-        tech: 'Laravel • Blade • MySQL • M-Pesa Daraja API',
-        role: 'Sole Developer -backend architecture, payroll logic, M-Pesa integration, and UI design.',
-        demoUrl: null,
-        repoUrl: 'https://github.com/JOHN-ITDEVELOPER',
-        repoLabel: 'GitHub Profile'
-    },
     kenswed: {
-        title: 'Kenswed -School Management System',
+        title: 'School Management System (KSSMS)',
         image: 'assets/kenswed-dashboard.png',
-        alt: 'Kenswed dashboard screenshot',
-        description: 'A comprehensive web-based school management system designed to streamline educational administration. Kenswed allows schools to manage student registration, track exam schedules, enter live results, and generate detailed reports, with an admin dashboard for staff and real-time access to student performance data.',
-        tech: 'PHP • MySQL • Bootstrap • Chart.js • XAMPP',
-        role: 'Lead Developer -database design, admin dashboard, results release workflow, and reporting modules.',
+        alt: 'School Management System (KSSMS) dashboard showing student registration and exam results',
+        description: 'A web-based school management system for managing student registration, exam schedules, live results entry, and report generation, with an admin dashboard for staff and real-time access to student performance data.',
+        tech: 'PHP • MySQL • Bootstrap • Chart.js',
+        role: 'Lead Developer — database design, admin dashboard, results release workflow, and reporting modules.',
         demoUrl: 'https://kssms.vercel.app/',
-        repoUrl: 'https://github.com/JOHN-ITDEVELOPER',
-        repoLabel: 'GitHub Profile'
-    },
-    'ai-attendance': {
-        title: 'AI Attendance System',
-        image: 'assets/ai-attendance.png',
-        alt: 'AI Attendance System screenshot',
-        description: 'An attendance tracking system using facial recognition for automated check-ins. The system identifies and verifies individuals and automatically records attendance with timestamp data. Built with React and TypeScript for a type-safe frontend that communicates with a facial recognition API.',
-        tech: 'React • TypeScript • Facial Recognition API • REST API',
-        role: 'Frontend Developer -React components, API integration, state management, and responsive UI.',
-        demoUrl: null,
-        repoUrl: 'https://github.com/JOHN-ITDEVELOPER',
-        repoLabel: 'GitHub Profile'
-    },
-    'password-manager': {
-        title: 'Password Manager',
-        image: 'assets/password-manager.png',
-        alt: 'Password Manager application screenshot',
-        description: 'A secure desktop application built with Java for storing and managing credentials locally. Features encrypted credential storage using AES encryption, a password generator, edit/delete functionality, and encrypted backups of the vault.',
-        tech: 'Java • Swing • AES Encryption • File I/O',
-        role: 'Lead Developer -Swing UI, AES encryption module, encrypted backup functionality.',
-        demoUrl: null,
+        demoLabel: 'Visit Live Site',
         repoUrl: 'https://github.com/JOHN-ITDEVELOPER',
         repoLabel: 'GitHub Profile'
     },
     atm: {
         title: 'ATM System',
         image: 'assets/atm-system.png',
-        alt: 'ATM System screenshot',
-        description: 'A desktop banking application that simulates ATM operations: secure authentication, account management, deposits and withdrawals, balance inquiry, transaction history, and mini-statement generation. Built with Visual Basic and SQLite for local data storage.',
-        tech: 'Visual Basic • SQLite • MS Access • CRUD Operations',
-        role: 'Lead Developer -banking operations, security features, database schema, and UI.',
+        alt: 'ATM System VB.NET desktop banking application interface',
+        description: 'A desktop banking application simulating ATM operations: authentication, account management, deposits and withdrawals, balance inquiry, transaction history, and mini-statement generation.',
+        tech: 'VB.NET • SQLite • MS Access',
+        role: 'Lead Developer — banking operations, authentication, database schema, and desktop UI.',
         demoUrl: null,
         repoUrl: 'https://github.com/JOHN-ITDEVELOPER/AtmSystem_VB.NET',
         repoLabel: 'View Repository'
@@ -85,25 +41,36 @@ const projectsData = {
     speedtest: {
         title: 'Speed Test',
         image: 'assets/speedtest.png',
-        alt: 'Speed Test application screenshot',
-        description: 'A web-based internet speed testing application that measures download speed, upload speed, and ping latency, with a clean interface and visual result graphs.',
-        tech: 'HTML5 • CSS3 • JavaScript • Web APIs',
-        role: 'Lead Developer -UI/UX, speed testing logic, and results visualization.',
+        alt: 'Speed Test web application showing download, upload, and latency metrics',
+        description: 'A web-based internet speed testing application that measures download speed, upload speed, and network latency, with visual result graphs.',
+        tech: 'HTML • CSS • JavaScript',
+        role: 'Lead Developer — UI/UX, speed testing logic, and results visualization.',
         demoUrl: 'https://netspeed-test.vercel.app/',
+        demoLabel: 'Visit Live Site',
         repoUrl: 'https://github.com/JOHN-ITDEVELOPER/Net_SpeedTest',
         repoLabel: 'View Repository'
     },
-    'client-portfolio': {
-        title: 'Client Portfolio Website',
-        image: 'assets/client-portfolio.png',
-        alt: 'Client portfolio website screenshot',
-        description: 'A professional portfolio website designed and developed for a client, with smooth scroll animations, responsive design, contact form integration, and optimized performance.',
-        tech: 'HTML5 • CSS3 • JavaScript • Responsive Design',
-        role: 'Frontend Developer -full design and development, responsive implementation, animation effects, client collaboration.',
-        demoUrl: 'https://evelynk-portfolio.vercel.app/',
-        demoLabel: 'View Live',
-        repoUrl: 'https://github.com/JOHN-ITDEVELOPER/Evelyn_Portfolio',
-        repoLabel: 'View Repository'
+    'password-manager': {
+        title: 'Password Manager',
+        image: null,
+        alt: '',
+        description: 'A desktop application built with Java for storing and managing credentials locally using AES encryption, featuring a password generator, edit/delete actions, and encrypted vault backups.',
+        tech: 'Java • Swing • AES Encryption',
+        role: 'Lead Developer — Swing UI, AES encryption module, and encrypted backup functionality.',
+        demoUrl: null,
+        repoUrl: 'https://github.com/JOHN-ITDEVELOPER',
+        repoLabel: 'GitHub Profile'
+    },
+    'ai-attendance': {
+        title: 'AI Attendance System',
+        image: 'assets/ai-attendance.png',
+        alt: 'AI Attendance System facial recognition check-in interface',
+        description: 'An attendance tracking prototype using facial recognition for automated student and employee check-ins with timestamp recording, built with a type-safe React and TypeScript frontend.',
+        tech: 'React • TypeScript • Facial Recognition API',
+        role: 'Frontend Developer — React components, API integration, state management, and responsive UI.',
+        demoUrl: null,
+        repoUrl: 'https://github.com/JOHN-ITDEVELOPER',
+        repoLabel: 'GitHub Profile'
     }
 };
 
@@ -113,7 +80,7 @@ const projectsData = {
 menuToggle.addEventListener('click', () => {
     navMenu.classList.toggle('active');
     const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-    menuToggle.setAttribute('aria-expanded', !isExpanded);
+    menuToggle.setAttribute('aria-expanded', String(!isExpanded));
 });
 
 navLinks.forEach(link => {
@@ -136,7 +103,10 @@ document.addEventListener('click', (e) => {
 let lastFocusedElement = null;
 
 projectCards.forEach(card => {
-    card.addEventListener('click', () => openProjectFromCard(card));
+    card.addEventListener('click', (e) => {
+        if (e.target.closest('a')) return;
+        openProjectFromCard(card);
+    });
     card.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
@@ -154,40 +124,65 @@ function openProjectFromCard(card) {
     }
 }
 
+function createDetailSection(headingText, bodyText) {
+    const heading = document.createElement('h3');
+    heading.textContent = headingText;
+    const paragraph = document.createElement('p');
+    paragraph.textContent = bodyText;
+    return [heading, paragraph];
+}
+
 function openProjectModal(project) {
     document.getElementById('modalTitle').textContent = project.title;
-    document.getElementById('modalImage').src = project.image;
-    document.getElementById('modalImage').alt = project.alt;
-    document.getElementById('modalDescription').textContent = project.description;
-    document.getElementById('modalTech').textContent = project.tech;
-    document.getElementById('modalRole').textContent = project.role;
 
-    const linksDiv = document.getElementById('modalLinks');
-    linksDiv.innerHTML = '';
+    const modalBody = document.getElementById('modalBody');
+    modalBody.innerHTML = '';
 
-    if (project.demoUrl) {
-        const demoLink = document.createElement('a');
-        demoLink.href = project.demoUrl;
-        demoLink.target = '_blank';
-        demoLink.rel = 'noopener noreferrer';
-        demoLink.innerHTML = `<i class="fas fa-external-link-alt"></i> ${project.demoLabel || 'Live Demo'}`;
-        linksDiv.appendChild(demoLink);
+    if (project.image) {
+        const img = document.createElement('img');
+        img.src = project.image;
+        img.alt = project.alt;
+        img.loading = 'lazy';
+        modalBody.appendChild(img);
     }
 
-    if (project.repoUrl) {
-        const repoLink = document.createElement('a');
-        repoLink.href = project.repoUrl;
-        repoLink.target = '_blank';
-        repoLink.rel = 'noopener noreferrer';
-        repoLink.innerHTML = `<i class="fab fa-github"></i> ${project.repoLabel || 'View Repository'}`;
-        linksDiv.appendChild(repoLink);
+    const details = document.createElement('div');
+    details.className = 'modal-details';
+
+    createDetailSection('Overview', project.description).forEach(el => details.appendChild(el));
+    createDetailSection('Technology Stack', project.tech).forEach(el => details.appendChild(el));
+    createDetailSection('My Role', project.role).forEach(el => details.appendChild(el));
+
+    if (project.demoUrl || project.repoUrl) {
+        const linksHeading = document.createElement('h3');
+        linksHeading.textContent = 'Links';
+        details.appendChild(linksHeading);
+
+        const linksDiv = document.createElement('div');
+        linksDiv.className = 'modal-links';
+
+        if (project.demoUrl) {
+            const demoLink = document.createElement('a');
+            demoLink.href = project.demoUrl;
+            demoLink.target = '_blank';
+            demoLink.rel = 'noopener noreferrer';
+            demoLink.innerHTML = `<i class="fas fa-external-link-alt" aria-hidden="true"></i> ${project.demoLabel || 'Live Demo'}`;
+            linksDiv.appendChild(demoLink);
+        }
+
+        if (project.repoUrl) {
+            const repoLink = document.createElement('a');
+            repoLink.href = project.repoUrl;
+            repoLink.target = '_blank';
+            repoLink.rel = 'noopener noreferrer';
+            repoLink.innerHTML = `<i class="fab fa-github" aria-hidden="true"></i> ${project.repoLabel || 'View Repository'}`;
+            linksDiv.appendChild(repoLink);
+        }
+
+        details.appendChild(linksDiv);
     }
 
-    if (!project.demoUrl && !project.repoUrl) {
-        const note = document.createElement('span');
-        note.textContent = 'Case study -links coming soon';
-        linksDiv.appendChild(note);
-    }
+    modalBody.appendChild(details);
 
     projectModal.classList.add('active');
     projectModal.setAttribute('aria-hidden', 'false');
@@ -241,7 +236,7 @@ contactForm.addEventListener('submit', async (e) => {
 
     try {
         submitBtn.disabled = true;
-        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin" aria-hidden="true"></i> Sending...';
 
         const response = await fetch('https://formspree.io/f/xreapelo', {
             method: 'POST',
@@ -290,7 +285,7 @@ if (!prefersReducedMotion) {
         });
     }, observerOptions);
 
-    document.querySelectorAll('.skill-category, .project-card').forEach(el => {
+    document.querySelectorAll('.timeline-item, .cert-card, .skill-category, .case-study-card, .projects-featured-row .project-card').forEach(el => {
         el.style.opacity = '0';
         el.style.transform = 'translateY(20px)';
         observer.observe(el);
@@ -302,22 +297,12 @@ if (!prefersReducedMotion) {
    ======================================== */
 window.addEventListener('load', () => {
     Object.values(projectsData).forEach(project => {
+        if (!project.image) return;
         const link = document.createElement('link');
         link.rel = 'prefetch';
         link.as = 'image';
         link.href = project.image;
         document.head.appendChild(link);
-    });
-});
-
-/* ========================================
-   Coming Soon Social Link Handler
-   ======================================== */
-document.querySelectorAll('.coming-soon-link').forEach(link => {
-    link.addEventListener('click', (e) => {
-        e.preventDefault();
-        const platform = link.getAttribute('data-platform');
-        showToast(`${platform} profile coming soon`);
     });
 });
 
@@ -339,34 +324,35 @@ function showToast(message, type = 'info') {
 }
 
 /* ========================================
-   Load More Projects
+   More Projects Toggle
    ======================================== */
 const loadMoreBtn = document.getElementById('loadMoreBtn');
-const hiddenProjects = document.querySelectorAll('.project-card.hidden-project');
-let projectsVisible = false;
+const moreProjectsGroup = document.getElementById('moreProjectsGroup');
 
-loadMoreBtn.addEventListener('click', () => {
-    projectsVisible = !projectsVisible;
+if (loadMoreBtn && moreProjectsGroup) {
+    loadMoreBtn.addEventListener('click', () => {
+        const isExpanded = loadMoreBtn.getAttribute('aria-expanded') === 'true';
+        const nextState = !isExpanded;
 
-    hiddenProjects.forEach(project => {
-        project.classList.toggle('show', projectsVisible);
-        if (projectsVisible && !prefersReducedMotion) {
-            project.style.opacity = '0';
-            project.style.transform = 'translateY(20px)';
-            requestAnimationFrame(() => {
-                project.style.animation = 'slideUp 0.5s ease forwards';
-            });
+        moreProjectsGroup.hidden = !nextState;
+        loadMoreBtn.setAttribute('aria-expanded', String(nextState));
+
+        if (nextState) {
+            loadMoreBtn.innerHTML = '<i class="fas fa-chevron-up" aria-hidden="true"></i> Hide more projects';
+            if (!prefersReducedMotion) {
+                moreProjectsGroup.querySelectorAll('.project-card').forEach(card => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    requestAnimationFrame(() => {
+                        card.style.animation = 'slideUp 0.45s ease forwards';
+                    });
+                });
+            }
+        } else {
+            loadMoreBtn.innerHTML = '<i class="fas fa-chevron-down" aria-hidden="true"></i> More projects (4)';
         }
     });
-
-    if (projectsVisible) {
-        loadMoreBtn.innerHTML = '<i class="fas fa-chevron-up"></i> Show Less Projects';
-        loadMoreBtn.setAttribute('aria-expanded', 'true');
-    } else {
-        loadMoreBtn.innerHTML = '<i class="fas fa-chevron-down"></i> Load More Projects';
-        loadMoreBtn.setAttribute('aria-expanded', 'false');
-    }
-});
+}
 
 /* ========================================
    Theme Toggle (Dark/Light Mode)
@@ -376,10 +362,10 @@ const themeToggle = document.getElementById('themeToggle');
 function applyTheme(theme) {
     if (theme === 'light') {
         document.body.classList.add('light-mode');
-        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+        themeToggle.innerHTML = '<i class="fas fa-sun" aria-hidden="true"></i>';
     } else {
         document.body.classList.remove('light-mode');
-        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+        themeToggle.innerHTML = '<i class="fas fa-moon" aria-hidden="true"></i>';
     }
 }
 
@@ -392,5 +378,3 @@ themeToggle.addEventListener('click', () => {
     applyTheme(nextTheme);
     localStorage.setItem('theme', nextTheme);
 });
-
-console.log('Portfolio loaded successfully v2.0');
